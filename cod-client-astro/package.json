@@ -17,7 +17,7 @@
     "smoke": "node scripts/smoke.mjs"
   },
   "dependencies": {
-    "@astrojs/cloudflare": "^14.3.1",
+    "@astrojs/cloudflare": "^15.0.0",
     "@astrojs/react": "^7.1.0",
     "@better-auth/oauth-provider": "^1.7.1",
     "@fontsource-variable/cairo": "^5.3.0",
